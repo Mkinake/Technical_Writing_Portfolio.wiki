@@ -2,7 +2,7 @@
 Technical writing is constantly changing due to technological progress. 
 If you keep up with these changes and adapt accordingly, you will gain an advantage over your competitors.
 
-Focus on learning cutting-edge skills. Develop your expertise in content management systems (CMS), [single-sourcing](https://clickhelp.com/online-software-documentation-tool/clickhelp-integrations/), social media documentation, and other industry-shaping technologies.
+Focus on learning cutting-edge skills. Develop your expertise in content management systems (CMS), [single-sourcing](https://clickhelp.com/online-software-documentation-tool/clickhelp-integrations/), social media documentation, and other industry-shaping technologies. [Portfolio Sample List](#Portfolio-Sample-List)
 ***
 
 ![](https://github.com/Mkinake/Technical_Writing_Portfolio/blob/main/Knowledgebase.jpg)
